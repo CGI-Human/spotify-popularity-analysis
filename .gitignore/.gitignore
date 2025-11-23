@@ -1,0 +1,13 @@
+notebooks/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE junk
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
